@@ -1,0 +1,81 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+h1 {
+    color: #1a73e8;
+    margin-bottom: 20px;
+}
+input[type="text"] {
+    width: calc(100% - 22px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+.botones {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+button {
+    flex-grow: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.btn-adicionar {
+    background-color: #1a73e8;
+    color: white;
+}
+.btn-adicionar:hover {
+    background-color: #155ab6;
+}
+.btn-sortear {
+    background-color: #28a745;
+    color: white;
+}
+.btn-sortear:hover {
+    background-color: #218838;
+}
+#lista-amigos ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 0;
+}
+#lista-amigos li {
+    background-color: #e9ecef;
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+    text-align: left;
+}
+#resultado {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #d93025;
+    
+    margin-top: 20px;
+    min-height: 30px; 
+}
